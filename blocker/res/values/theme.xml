@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_background">#1F6B45</color>
+    <color name="bg">#F6F7F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="line">#DDE1DC</color>
+    <color name="text">#18201B</color>
+    <color name="muted">#59645D</color>
+    <color name="accent">#1F6B45</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="blocked">#A8321F</color>
+    <color name="warn_bg">#FFF1D6</color>
+    <color name="warn_text">#5C3D00</color>
+
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:alertDialogTheme">@style/DialogTheme</item>
+    </style>
+
+    <style name="DialogTheme" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:buttonBarButtonStyle">@style/DialogButton</item>
+    </style>
+</resources>

@@ -1,0 +1,20 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width">
+<style>body{font:18px sans-serif;margin:24px} #ad{min-height:250px;width:300px;border:1px dashed #888;margin:24px 0}</style>
+<h2>Test Ads</h2>
+<p>Normal internet: <b id="content">checking…</b></p>
+<p>Google sample ad: <b id="ad-status">loading…</b></p>
+<div id="ad"></div>
+<script>
+  function show(id, text) { document.getElementById(id).textContent = text; }
+  function ad(text) { show('ad-status', text); native.report('ad', text); }
+  window.googletag = { cmd: [] };
+  googletag.cmd.push(function () {
+    // Google's public sample ad unit, from its Publisher Tag documentation.
+    googletag.defineSlot('/6355419/Travel/Europe/France/Paris', [300, 250], 'ad').addService(googletag.pubads());
+    googletag.pubads().addEventListener('slotRenderEnded', function (e) { ad(e.isEmpty ? 'no ad returned' : 'ad shown'); });
+    googletag.enableServices();
+    googletag.display('ad');
+  });
+</script>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" onerror="ad('blocked')"></script>

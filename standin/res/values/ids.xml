@@ -1,0 +1,4 @@
+<resources>
+    <item name="card_list" type="id" /><item name="news_card" type="id" /><item name="news_title" type="id" />
+    <item name="tv_byline_combined" type="id" /><item name="card" type="id" /><item name="image" type="id" />
+</resources>

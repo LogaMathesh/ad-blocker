@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#111512</color>
+    <color name="surface">#1A201C</color>
+    <color name="line">#2E3731</color>
+    <color name="text">#E8EDE9</color>
+    <color name="muted">#A0ACA4</color>
+    <color name="accent">#7CCBA0</color>
+    <color name="on_accent">#0C2417</color>
+    <color name="blocked">#F2937F</color>
+    <color name="warn_bg">#3A2C0E</color>
+    <color name="warn_text">#FFDFA3</color>
+
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:alertDialogTheme">@style/DialogTheme</item>
+    </style>
+
+    <style name="DialogTheme" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:buttonBarButtonStyle">@style/DialogButton</item>
+    </style>
+</resources>
